@@ -33,7 +33,9 @@ The thesis examines several machine learning approaches and their potential appl
 
 ## Thesis Document
 
-The complete Master's thesis is available in PDF format in this repository.
+The complete Master's thesis is available below:
+
+[View / Download Master's Thesis (PDF)](./%CE%9C%CE%B5%CF%84%CE%B1%CF%80%CF%84%CF%85%CF%87%CE%B9%CE%B1%CE%BA%CE%AE%20%CE%94%CE%B9%CE%B1%CF%84%CF%81%CE%B9%CE%B2%CE%AE.pdf)
 
 ## Author
 
